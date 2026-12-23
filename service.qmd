@@ -1,0 +1,75 @@
+---
+title: Service
+---
+
+::: {.service .records}
+
+## Service to community
+
+- Senior PC in IJCAI-2027
+
+- Senior PC in ECAI-2027
+
+- Area Chair in AAMAS-2027
+
+- Area Chair in IJCNN-2027
+
+- PC member in Web Conference-2027
+
+- PC Member in ICLR-2027
+
+- PC Member in AAAI-2027
+
+- PC Member in KDD-2027
+
+- PC Member in NeurIPS-2026
+
+- Senior PC member in IJCAI-ECAI-2026 (Silver Tier Recognition)
+
+- PC member in KDD-2026
+
+- PC member in Web Conference-2026
+
+- PC member in AAAI-2026
+
+- Senior PC member in ECAI-2025
+
+- PC member in IJCAI-2025
+
+- PC member in KDD-2025 (Commendable Reviewer)
+
+- PC member in AAMAS-2025
+
+- Senior PC member in ECAI-2024
+
+- PC member in IJCAI-2024
+
+- PC member in ECAI-2023 (Early Bird Reviewer Award)
+
+- PC member in IJCAI-2023
+
+I also regularly serve as a reviewer for computer science and mathematics journals such as:
+
+- [IEEE Transactions on Knowledge and Data Engineering (TKDE)](<https://www.computer.org/csdl/journal/tk>)
+
+- [IEEE Transactions on Neural Networks and Learning System (TNNLS)](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962385>)
+
+- [Information Sciences](<https://www.sciencedirect.com/journal/information-sciences>)
+
+- [Discrete Applied Mathematics](<https://www.sciencedirect.com/journal/discrete-applied-mathematics>)
+
+- [Social Choice and Welfare](<https://link.springer.com/journal/355>)
+
+## Service to ANU
+
+- [2026–present] Sub-Dean, Student Experience, ANU College of Systems and Society
+
+- [2025–present] Member, Recognition and Elevation Committee, ANU School of Computing
+
+- [2024–2026] Engaged Education Convenor, ANU School of Computing
+
+- [2023–present] Member, ANU Appeals Panel
+
+- [2022–present] ICPC Coach and Site Coordinator, ANU (team qualified for the ICPC World Finals in 2023)
+
+:::

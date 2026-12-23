@@ -1,0 +1,347 @@
+---
+title: Publications
+---
+
+::: {.publications .records}
+
+## Recent Publications
+
+### 2027
+
+#### Counterfactual Supervision for Adaptive Propagation Controls in Graph Neural Networks
+
+[Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), [Deshani Geethika Poddenige](<https://scholar.google.com/citations?user=QSZaMo4AAAAJ&hl=en>), Ahad N. Zehmakan, [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>), and [Saman Halgamuge](<https://findanexpert.unimelb.edu.au/profile/2854-saman-halgamuge>).
+
+The Fifteenth International Conference on Learning Representations ([ICLR-2027](<https://iclr.cc/>)), 2027. (CORE A*)
+
+#### Spectral Projection Gates: Node-Adaptive Global Augmentation for Graph Neural Networks
+
+[Mohammad Shirzadi](<https://scholar.google.com/citations?user=KnmnDLgAAAAJ&hl=en>), [Ali Safarpoor Dehkordi](<https://scholar.google.com/citations?user=4l-AqfYAAAAJ&hl=en&oi=sra>), [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>), and Ahad N. Zehmakan.
+
+The 41st Annual AAAI Conference on Artificial Intelligence ([AAAI-27](<https://aaai.org/conference/aaai/aaai-27/>)), 2027. (CORE A*)
+
+#### The Best Edge Can Be Distant: Learning Edge Blocking Gains for Influence Minimization
+
+[Ali Safarpoor Dehkordi](<https://scholar.google.com/citations?user=4l-AqfYAAAAJ&hl=en&oi=sra>), [Mohammad Shirzadi](<https://scholar.google.com/citations?user=KnmnDLgAAAAJ&hl=en>), and Ahad N. Zehmakan.
+
+The 41st Annual AAAI Conference on Artificial Intelligence ([AAAI-27](<https://aaai.org/conference/aaai/aaai-27/>)), 2027. (CORE A*)
+
+#### Learning Graph-Conditioned Predictors in Weight Space
+
+Zhewei Chen, [Hao Zhu](<https://scholar.google.com/citations?user=cpee-44AAAAJ&hl=en>), and Ahad N. Zehmakan
+
+The ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-27](<https://kdd2027.kdd.org/>)), 2027. (CORE A*)
+
+### 2026
+
+#### [Distilling Graph Geometry: Knowledge Gap from GNNs to MLPs](<https://arxiv.org/pdf/2610.10520>)
+
+Zhewei Chen, [Hao Zhu](<https://scholar.google.com/citations?user=cpee-44AAAAJ&hl=en>), [Jiaojiao Jiang](<https://scholar.google.com/citations?user=s9ikcnkAAAAJ&hl=en>), and Ahad N. Zehmakan
+
+The Fortieth Annual Conference on Neural Information Processing Systems ([NeurIPS-2026](<https://neurips.cc/>)), 2026. (CORE A*)
+
+#### [Not Just Oversmoothing: Detecting Echo Chamber Effect in Graph Neural Networks](<https://arxiv.org/pdf/2609.06521>)
+
+[Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), Ahad N. Zehmakan, [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>), and [Saman Halgamuge](<https://findanexpert.unimelb.edu.au/profile/2854-saman-halgamuge>).
+
+The Fortieth Annual Conference on Neural Information Processing Systems ([NeurIPS-2026](<https://neurips.cc/>)), 2026. (CORE A*)
+
+#### [Friedkin–Johnsen Opinion Dynamics on Hypergraphs](<https://ieeexplore.ieee.org/abstract/document/11719865>)
+
+Runze Zhang, [Gengyu Wang](<https://scholar.google.com/citations?user=nHqgJy8AAAAJ&hl=zh-CN>), Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://scholar.google.com.hk/citations?user=DrcEuSkAAAAJ&hl=en>).
+
+IEEE Transactions on Knowledge and Data Engineering ([TKDE](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69>)), 2026. (SJR Q1)
+
+#### [Quantifying and Minimizing Perception Gap in Social Networks](<https://arxiv.org/abs/2511.12106>)
+
+[Hemant Kumar Gehlot](<https://scholar.google.com/citations?user=rQbycd0AAAAJ&hl=en&oi=sra>)*, [Mohammad Shirzadi](<https://scholar.google.com/citations?user=KnmnDLgAAAAJ&hl=en>)*, [Junhao Gan](<https://sites.google.com/site/junhogan/>), and Ahad N. Zehmakan.
+
+IEEE Transactions on Knowledge and Data Engineering ([TKDE](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69>)), 2026. (SJR Q1)
+
+#### [JECHO: Scalable Echo Chamber Detection via Jaccard-based Homophily and Seed Expansion](<https://arxiv.org/abs/2608.21957>)
+
+[Ali Safarpoor Dehkordi](<https://scholar.google.com/citations?user=4l-AqfYAAAAJ&hl=en&oi=sra>), [Atsushi Miyauchi](<https://sites.google.com/view/miyauchi/home>), [Francesco Bonchi](<https://www.francescobonchi.com/>), and Ahad N. Zehmakan.
+
+Proceedings of the 35th ACM International Conference on Information and Knowledge Management ([CIKM-2026](<https://cikm2026.diag.uniroma1.it/>)), 2026. (CORE A)
+
+#### [Efficient Approximation Algorithms for Resolvent Subgraph Centrality on Signed Graphs](<https://ieeexplore.ieee.org/document/11676410>)
+
+[Yubo Sun](<https://scholar.google.com/citations?user=yuFVuLgAAAAJ&hl=en&oi=sra>), [Haoxin Sun](<https://scholar.google.com/citations?user=IPVq8H8AAAAJ&hl=zh-CN>), Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://scholar.google.com.hk/citations?user=DrcEuSkAAAAJ&hl=en>).
+
+IEEE Transactions on Knowledge and Data Engineering ([TKDE](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69>)), 2026. (SJR Q1)
+
+#### [Invariant-Stratified Propagation for Expressive Graph Neural Networks](<https://arxiv.org/pdf/2603.01388>)
+
+[Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), Ahad N. Zehmakan, [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>), and [Saman Halgamuge](<https://findanexpert.unimelb.edu.au/profile/2854-saman-halgamuge>).
+
+The ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-26](<https://kdd2026.kdd.org/>)), 2026. (CORE A*)
+
+#### [Adaptive Initial Residual Connections for GNNs with Theoretical Guarantees](<https://arxiv.org/abs/2511.06598>)
+
+[Mohammad Shirzadi](<https://scholar.google.com/citations?user=KnmnDLgAAAAJ&hl=en>), [Ali Safarpoor Dehkordi](<https://scholar.google.com/citations?user=4l-AqfYAAAAJ&hl=en&oi=sra>), and Ahad N. Zehmakan.
+
+The 40th Annual AAAI Conference on Artificial Intelligence ([AAAI-26](<https://aaai.org/conference/aaai/aaai-26/>)), 2026. (CORE A*)
+
+#### [Beyond Fixed Depth: Adaptive Graph Neural Networks for Node Classification Under Varying Homophily](<https://arxiv.org/abs/2511.06608>)
+
+[Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>), and Ahad N. Zehmakan.
+
+The 40th Annual AAAI Conference on Artificial Intelligence ([AAAI-26](<https://aaai.org/conference/aaai/aaai-26/>)), 2026. (CORE A*)
+
+#### [Fast Estimation of Pairwise Biharmonic Distance on Graphs](<https://dl.acm.org/doi/10.1145/3802058>)
+
+[Changan Liu](<https://scholar.google.com/citations?user=uk4iwHwAAAAJ&hl=en>), Xinna Zhou, Bo Zhang, Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://scholar.google.com.hk/citations?user=DrcEuSkAAAAJ&hl=en>).
+
+SIGMOD International Conference on Management of Data ([SIGMOD-26](<https://2026.sigmod.org/>)), 2026. (CORE A*)
+
+#### [Promoting Fairness in Information Access within Social Networks](<https://arxiv.org/abs/2512.14711>)
+
+[Changan Liu](<https://scholar.google.com/citations?user=uk4iwHwAAAAJ&hl=en>), [Xiaotian Zhou](<https://scholar.google.com/citations?user=ZIf9Gs0AAAAJ&hl=en>), Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://scholar.google.com.hk/citations?user=DrcEuSkAAAAJ&hl=en>).
+
+The 42nd IEEE International Conference on Data Engineering ([ICDE-26](<https://icde2026.github.io/>)), 2026. (CORE A*)
+
+#### [Efficient Edge Rewiring Strategies for Enhancing PageRank Fairness](<https://www.sciencedirect.com/science/article/pii/S0304397526000241>)
+
+[Changan Liu](<https://scholar.google.com/citations?user=uk4iwHwAAAAJ&hl=en>), [Haoxin Sun](<https://scholar.google.com/citations?user=IPVq8H8AAAAJ&hl=zh-CN>), Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://scholar.google.com.hk/citations?user=DrcEuSkAAAAJ&hl=en>).
+
+Theoretical Computer Science ([TCS](<https://www.sciencedirect.com/journal/theoretical-computer-science>)), 2026.
+
+### 2025
+
+#### [Depth-Adaptive Graph Neural Networks via Learnable Bakry-Emery Curvature](<https://arxiv.org/abs/2503.01079>)
+
+[Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), Ahad N. Zehmakan, and [Qing Wang](<https://comp.anu.edu.au/people/qing-wang/>)
+
+The 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-25](<https://kdd2025.kdd.org/>)), 2025. (CORE A*)
+
+#### [Efficient Algorithms for Computing Random Walk Centrality](<https://ieeexplore.ieee.org/abstract/document/11203251?casa_token=XzQv2np-kMkAAAAA:gKJ3BfoVCWLl8Msnp9ExWSlikoY_wxa-mUaQfJcbmfH9Lq3SD4PQXpG3ubqIwRQHgUx99fSjpg8>)
+
+[Changan Liu](<https://scholar.google.com/citations?user=uk4iwHwAAAAJ&hl=en>), [Zixuan Xie](<https://openreview.net/profile?id=~Zixuan_Xie2>), Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://scholar.google.com.hk/citations?user=DrcEuSkAAAAJ&hl=en>).
+
+IEEE Transactions on Knowledge and Data Engineering ([TKDE](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69>)), 2025. (SJR Q1)
+
+#### [Inter-Domain Routing with Extensible Criteria](<https://dl.acm.org/doi/abs/10.1145/3718958.3750528>)
+
+[S. Tabaeiaghdaei](<https://scholar.google.com/citations?user=-vY2VbkAAAAJ&hl=en>), [J. Bommel](<https://netsec.ethz.ch/people/jvanbommel/>), [M. Wyss](<https://scholar.google.com/citations?hl=en&user=LilHnl6iIHEC&view_op=list_works&sortby=pubdate>), [J. Sobrinho](<https://joaosobrinho.online.lx.it.pt/>), G. Barbiero, [G. Giuliari](<https://scholar.google.ch/citations?user=7rkkVXwAAAAJ&hl=en>), Ahad N. Zehmakan, and [A. Perrig](<https://scholar.google.com/citations?user=n-Oret4AAAAJ&hl=en>).
+
+The 39th ACM Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication ([SIGCOMM-25](<https://conferences.sigcomm.org/sigcomm/2025/>)), 2025. (CORE A*)
+
+#### [Viral Marketing and Convergence Properties in Generalised Voter Model](<https://ijcai-preprints.s3.us-west-1.amazonaws.com/2025/2712.pdf>)
+
+[Abhiram Manohara](<https://scholar.google.com.au/citations?user=q0gDfKEAAAAJ&hl=en>) and Ahad N. Zehmakan.
+
+The 34th International Joint Conference on Artificial Intelligence ([IJCAI-25](<https://2025.ijcai.org/>)), 2025. (CORE A*)
+
+#### [A First Principles Approach to Trust-Based Recommendation Systems in Social Networks](<https://www.sciencedirect.com/science/article/pii/S2468696425000163?casa_token=0BHbNGmHYIMAAAAA:5Z6JPnL1NQUXrbnf707RAktRgCshX3WJq4-QnWC4ksZAqa1FUswDDrALv1jg2KQ1tT02cshGaHA>)
+
+Paras Stefanopoulos, [Sourin Chatterjee](<https://scholar.google.com/citations?user=0MwymWwAAAAJ&hl=en>), and Ahad N. Zehmakan.
+
+Online Social Networks and Media ([OSNEM](<https://www.sciencedirect.com/journal/online-social-networks-and-media>)), 2025. (SJR Q1)
+
+#### [Efficient Algorithms for Minimizing the Kirchhoff Index via Adding Edges](<https://ieeexplore.ieee.org/abstract/document/10930793>)
+
+[Xiaotian Zhou](<https://scholar.google.com/citations?user=ZIf9Gs0AAAAJ&hl=en>), Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://scholar.google.com.hk/citations?user=DrcEuSkAAAAJ&hl=en>).
+
+IEEE Transactions on Knowledge and Data Engineering ([TKDE](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69>)), 2025. (SJR Q1)
+
+#### [Opinion Diffusion in Graphs: An Adversarial Approach](<https://www.sciencedirect.com/science/article/pii/S0304397525001264>)
+
+Ahad N. Zehmakan.
+
+Theoretical Computer Science ([TCS](<https://www.sciencedirect.com/journal/theoretical-computer-science>)), 2025. (SJR Q2)
+
+#### [More Efficient Sybil Detection Mechanisms Leveraging Resistance of Users to Attack Requests](<https://arxiv.org/abs/2501.16624>)
+
+[Ali Safarpoor Dehkordi](<https://scholar.google.com/citations?user=4l-AqfYAAAAJ&hl=en&oi=sra>) and Ahad N. Zehmakan.
+
+The 24th International Conference on Autonomous Agents and Multiagent Systems ([AAMAS-25](<https://aamas2025.org/>)), 2025. (CORE A*)
+
+#### [DeepSN: A Sheaf Neural Framework for Influence Maximization](<https://www.arxiv.org/abs/2412.12416>)
+
+[Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), [Qing Wang](<https://comp.anu.edu.au/people/qing-wang/>) and Ahad N. Zehmakan.
+
+The 39th Annual AAAI Conference on Artificial Intelligence ([AAAI-25](<https://www.wsdm-conference.org/2025/https://aaai.org/conference/aaai/aaai-25/>)), 2025. (CORE A*)
+
+#### [Do Stubborn Users Always Cause More Polarization and Disagreement? A Mathematical Study](<https://arxiv.org/abs/2410.22577>)
+
+[Mohammad Shirzadi](<https://scholar.google.com/citations?user=KnmnDLgAAAAJ&hl=en>) and Ahad N. Zehmakan.
+
+The 18th ACM International Conference on Web Search and Data Mining ([WSDM-25](<https://www.wsdm-conference.org/2025/>)), 2025. (CORE A)
+
+### 2024
+
+#### [Spectral Cluster Supertree: Fast and Statistically Robust Merging of Rooted Phylogenetic Trees](<https://www.biorxiv.org/content/biorxiv/early/2024/05/10/2024.05.07.593083.full.pdf>)
+
+Robert McArthur, Ahad N. Zehmakan, [Michael Charleston](<https://scholar.google.com/citations?user=rUFb64cAAAAJ&hl=en>), [Yu Lin](<https://scholar.google.com/citations?user=KDwSQ0gAAAAJ>), and [Gavin Huttley](<https://scholar.google.com/citations?user=hVwLdqIAAAAJ&hl=en>).
+
+[Frontiers in Molecular Biosciences](<https://www.frontiersin.org/journals/molecular-biosciences>), 2024. (SJR Q1)
+
+#### [The Impact of External Sources on the Friedkin--Johnsen Model](<https://dl.acm.org/doi/10.1145/3627673.3679780>)
+
+[Carlotte Out](<https://scholar.google.com/citations?user=UFUPwjQAAAAJ&hl=en&oi=sra>), [Sijing Tu](<https://www.kth.se/profile/sijing>), [Stefan Neumann](<https://neumannstefan.com/>), and Ahad N. Zehmakan.
+
+The Conference on Information and Knowledge Management ([CIKM-24](<https://cikm2024.org/>)), 2024. (CORE A)
+
+#### [Fast Query of Biharmonic Distance in Networks](<https://dl.acm.org/doi/abs/10.1145/3637528.3671856>)
+
+[Changan Liu](<https://scholar.google.com/citations?user=uk4iwHwAAAAJ&hl=en>), Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://scholar.google.com.hk/citations?user=DrcEuSkAAAAJ&hl=en>).
+
+The 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-24](<https://kdd2024.kdd.org/>)), 2024. (CORE A*)
+
+#### [Majority Opinion Diffusion: When Tie-breaking Rule Matters](<https://link.springer.com/article/10.1007/s10458-024-09651-y>)
+
+Ahad N. Zehmakan.
+
+Journal of Autonomous Agents and Multiagent Systems ([JAAMAS](<https://link.springer.com/journal/10458>)), 2024. (CORE A)
+
+#### [Resistance Eccentricity in Graphs: Distribution, Computation and Optimization](<https://ieeexplore.ieee.org/abstract/document/10597994>)
+
+Zenan Lu, [Xiaotian Zhou](<https://scholar.google.com/citations?hl=en&user=ZIf9Gs0AAAAJ>), Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://sites.google.com/view/ahadnzehmakan/home>).
+
+The 40th IEEE International Conference on Data Engineering ([ICDE-24](<https://icde2024.github.io/>)), 2024. (CORE A*)
+
+#### [Viral Marketing in Social Networks with Competing Products](<https://arxiv.org/abs/2312.15819>)
+
+Ahad N. Zehmakan, [Xiaotian Zhou](<https://scholar.google.com/citations?hl=en&user=ZIf9Gs0AAAAJ>), and [Zhongzhi Zhang](<https://sites.google.com/view/ahadnzehmakan/home>).
+
+The 23rd International Conference on Autonomous Agents and Multiagent Systems ([AAMAS-24](<https://www.aamas2024-conference.auckland.ac.nz/>)), 2024. (CORE A*)
+
+#### [Majority-based Preference Diffusion on Social Networks](<https://arxiv.org/abs/2312.15140>)
+
+Ahad N. Zehmakan.
+
+The 23rd International Conference on Autonomous Agents and Multiagent Systems ([AAMAS-24](<https://www.aamas2024-conference.auckland.ac.nz/>)), 2024. (CORE A*)
+
+### 2023
+
+#### [Majority Vote In Social Networks](<https://www.sciencedirect.com/science/article/pii/S0020025523015554>)
+
+[Charlotte Out](<https://scholar.google.com/citations?user=UFUPwjQAAAAJ&hl=en&oi=sra>) and Ahad N. Zehmakan.
+
+[Information Sciences](<https://www.sciencedirect.com/journal/information-sciences>), 2023. (SJR Q1)
+
+#### [A Novel Room-Based Epidemic Model: Quarantine, Testing, and Vaccination Strategies](<https://arxiv.org/abs/2310.12171>)
+
+[Sourin Chatterjee](<https://scholar.google.com/citations?user=0MwymWwAAAAJ&hl=en>), Ahad N. Zehmakan, and Sujay Rastogi.
+
+Chaos, Solitons & Fractals ([Chaos](<https://www.sciencedirect.com/journal/chaos-solitons-and-fractals>)), 2023. (SJR Q1)
+
+#### [Graph-based Generalization of Galam Model: Convergence Time and Influential Nodes](<https://www.mdpi.com/2624-8174/5/4/71>)
+
+Sining Li and Ahad N. Zehmakan.
+
+[Physics](<https://www.mdpi.com/journal/physics>), 2023.
+
+#### [A Fast Algorithm for Moderating Critical Nodes via Edge Removal](<https://ieeexplore.ieee.org/abstract/document/10234576>)
+
+[Changan Liu](<https://scholar.google.com/citations?user=uk4iwHwAAAAJ&hl=en>), [Xiaotian Zhou](<https://scholar.google.com/citations?user=ZIf9Gs0AAAAJ&hl=en>), Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://scholar.google.com.hk/citations?user=DrcEuSkAAAAJ&hl=en>).
+
+IEEE Transactions on Knowledge and Data Engineering ([TKDE](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69>)), 2023. (SJR Q1)
+
+#### [Effective Vaccination Strategies in Network-based SIR Model](<https://arxiv.org/abs/2305.16458>)
+
+[Sourin Chatterjee](<https://scholar.google.com/citations?user=0MwymWwAAAAJ&hl=en>) and Ahad N. Zehmakan.
+
+Chaos, Solitons & Fractals ([Chaos](<https://www.sciencedirect.com/journal/chaos-solitons-and-fractals>)), 2023. (SJR Q1)
+
+#### [Mitigating Misinformation Spreading in Social Networks Via Edge Blocking](<https://arxiv.org/abs/2308.08860>)
+
+Ahad N. Zehmakan and Khushvind Maurya.
+
+The 20-th Pacific Rim International Conference on Artificial Intelligence ([PRICAI)](<https://www.pricai.org/2023/>), 2023. (CORE B)
+
+#### [Minimum Target Sets in Non-Progressive Threshold Models: When Timing Matters](<https://arxiv.org/abs/2307.09111>)
+
+Hossein Solatni, Ahad N. Zehmakan, Attabak B. Hushmandi.
+
+The 26th European Conference on Artificial Intelligence ([ECAI-23](<https://ecai2023.eu/>)), 2023. (CORE A)
+
+#### [Why Rumors Spread Fast in Social Networks, and How to Stop It](<https://arxiv.org/abs/2305.08558>)
+
+Ahad N. Zehmakan, [Charlotte Out](<https://scholar.google.co.uk/citations?user=UFUPwjQAAAAJ&hl=en>), Sajjad Hesamipour Khelejan.
+
+The 32nd International Joint Conference on Artificial Intelligence ([IJCAI-23](<https://ijcai-23.org/>)), 2023. (CORE A*)
+
+#### [Random Majority Opinion Diffusion: Stabilization Time, Absorbing States, and Influential Nodes](<https://arxiv.org/abs/2302.06760>)
+
+Ahad N. Zehmakan.
+
+The 22nd International Conference on Autonomous Agents and Multiagent Systems ([AAMAS-23](<https://aamas2023.soton.ac.uk/>)), 2023. (CORE A*)
+
+Nominated for Best Paper Award
+
+## Some Selected Older Publications
+
+#### [On The Oracle Complexity of Higher-order Smooth Non-convex Finite-sum Optimization](<https://arxiv.org/abs/2103.05138>)
+
+[Nicolas Emmenegger](<https://scholar.google.com/citations?user=_Ngo54EAAAAJ&hl=en>), [Rasmus Kyng](<https://rasmuskyng.com/>), and Ahad N. Zehmakan.
+
+The 25th International Conference on Artificial Intelligence and Statistics ([AISTATS-22](<https://virtual.aistats.org/Conferences/2022>)), 2022. (CORE A)
+
+#### [Majority Vote in Social Networks: Make Random Friends or Be Stubborn to Overpower Elites](<https://arxiv.org/abs/2109.14265>)
+
+[Charlotte Out](<https://scholar.google.co.uk/citations?user=UFUPwjQAAAAJ&hl=en>) and Ahad N. Zehmakan.
+
+The 30th International Joint Conference on Artificial Intelligence ([IJCAI-21](<https://ijcai-21.org/>)), 2021. (CORE A*)
+
+#### [Majority Opinion Diffusion in Social Networks: An Adversarial Approach](<https://arxiv.org/abs/2012.03143>)
+
+Ahad N. Zehmakan.
+
+The 35th AAAI Conference on Artificial Intelligence ([AAAI-21](<https://aaai.org/Conferences/AAAI-21/>)), 2021. (CORE A*)
+
+#### [Threshold Behavior of Democratic Opinion Dynamics](<https://link.springer.com/article/10.1007/s10955-020-02515-1>)
+
+[Bernd Gärtner](<https://people.inf.ethz.ch/gaertner/index.html>) and Ahad N. Zehmakan.
+
+Journal of Statistical Physics ([JSP](<https://link.springer.com/journal/10955>)), 2020. (SJR Q2)
+
+#### [On The Spread of Information Through Graphs](<https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/411114/1/main.pdf>)
+
+Ahad N. Zehmakan.
+
+PhD Thesis, ETH Zurich, 2020.
+
+Nominated for ETH Medal
+
+#### [Rumor spreading: a Trigger for Proliferation or Fading Away](<https://aip.scitation.org/doi/10.1063/5.0006984>)
+
+Ahad N. Zehmakan and [Serge Galam](<https://scholar.google.fr/citations?user=9VLe8q4AAAAJ&hl=fr>).
+
+[Chaos: An Interdisciplinary Journal of Nonlinear Science](<https://aip.scitation.org/journal/cha>) ([Chaos](<https://aip.scitation.org/journal/cha>)), 2020. (SJR Q1)
+
+#### [Transition Operations Over Plane Trees](<https://pdf.sciencedirectassets.com/271536/1-s2.0-S0012365X20X00057/1-s2.0-S0012365X20301217/am.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEAgaCXVzLWVhc3QtMSJHMEUCICgg%2B07EWpfYT4i%2Bj9Ho7mIfPyeu65UGwe1eQ2xn90EHAiEAm8kpCtIUxSDAHb%2F6QmNlzzSp20xWoaHnFFJ8C%2FUZ3aIqswUIERAFGgwwNTkwMDM1NDY4NjUiDA0sb5DI7NNJ4v00ZSqQBQHK%2F3zkvcAqm%2BUObClfSJYaIf94chMLm7TcdJzFjKjECYg%2ByrXrAHNeBsCqSbUeI1WmbP0CA0SEtISuxpgqKwtIn50ZojeMQaBOCl2ljoFyZdP2NFYXeoSmDXOooJ8fUGqFZPAaqXiZfXtyIo496%2BUARCmrluNkiBV6YkDnJxb9EtA1WUmmRaCxHZAEHOK5OZKdwL%2FLG%2BkGrLjaEKOTOhVv67lMWU6d7KB7y7%2FlZ37Kdb%2F1wBQ%2FAnzR%2BvAUpkuitReqbrO7E5MVVy1ooS%2FT%2FAzsE62hW8hHlDeFL15w4NtEMWRzDv09lV6EjBnbTrGnSlXiuLlhXYuc1fi7U5rmJRtRactc8WDAsRtDTCWqm45P8mlxMGh79rd%2FaAb4%2FdLNJ0wvAZK0nMIrfcpdpEGAdBC%2F7cxPD2mNicaI0k3gDuN19RkkG7mYYX7NEIdvbhIoLPlDyFENVbaOr1DbGhln9%2BHFwXIp%2B3I8yNNkDbrad8Q%2B58%2FFdnutUqBD%2FCYXjSO6d0KDiLtQ6NQl0qUQxHG%2BigxRuudYJd0uNRBar46pjy%2FozEfzkFbhucsZMXvL4WzA%2B3oAdUDoe0xZnbpCexsj6cGVPfOR9UbIlX3HP0BFmw6Gnl6BQpBXVUxVS%2FpPmnvMTfziDJdb1KaUCGJDRUupEBu%2B4XhLutoIemqoQiASIFL0g4ra86DQ4dIhg47P%2FsXkagWMY14hbRG1sDwd3K5tpF2HknT3St14%2FE%2B7jDHfbZl3Z91ypmOXDse3VagAEtUlLktXSEBfFncbmKFfW772melpcjWvqOZUlyLTU4FKJ9q4U3kUBThT0rPODDrUNLAxLabDYayq7LC%2FsX3c0p1jx6ZbQV4vqjkgtP6743RXzBxLMPzFta8GOrEB%2FzUl7Z52INiYsGYJkB5H4FfSOCmBDizP9HtjhudMX3xC3vsVAB%2BF5RutYs3yYzlgiD2sh%2BDJ5VqgRquHQ3AeqybnVmRuK4%2Ftwq5QAMEZDZml%2F53GuPbqGClgorSSnOAvU3IQPMVQErFrtAd%2BhERArDQXrBZAlO13W2qkKTMyiVFuRwn0EO6BwTcZAcG6tcwWeyV8MQ5%2BqbJ5cD0aFZuN%2Bg0%2Fu%2B%2Bp4zDYy7SR9%2BCGrJop&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20240310T085546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTY666NTT6H%2F20240310%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=67c770ca9a20912666cb12b7d14806dca2886034a315d45fbc58d4c624c568f7&hash=0ac4ec312bea9b13f328e5a3dc8bd574e49587d29c6ec7b09666d682093d6b4d&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S0012365X20301217&tid=pdf-48187597-8ac9-4ade-8102-040b553a7310&sid=5d03c76c797559438c589947222333adbe47gxrqa&type=client>)
+
+[Torrie L Nichols](<https://dblp.org/pid/192/1501.html>), Ahad N. Zehmakan, [Alexander Pilz](<https://dblp.org/pid/29/7186.html>), and [Csaba D Tóth](<http://csabatoth.org/>).
+
+Discrete Mathematics ([DM](<https://www.sciencedirect.com/journal/discrete-mathematics>)), 2020. (SJR Q1)
+
+#### [Two Phase Transitions in Two-way Bootstrap Percolation](<https://drops.dagstuhl.de/opus/volltexte/2019/11501/>)
+
+Ahad N. Zehmakan.
+
+The 30th International Symposium on Algorithms and Computation ([ISAAC-19](<http://itcs.shufe.edu.cn/isaac2019/>)), 2019. (CORE A)
+
+Best Student Paper Award
+
+#### [Dynamic Monopolies in Two-way Bootstrap Percolation](<https://www.sciencedirect.com/science/article/pii/S0166218X19300940>)
+
+Clemens Jeger and Ahad N. Zehmakan.
+
+Discrete Applied Mathematics ([DAM](<https://www.journals.elsevier.com/discrete-applied-mathematics>)), 2019. (SJR Q2)
+
+#### [Opinion Forming in Erdős-Rényi Random Graph and Expanders](<http://drops.dagstuhl.de/opus/volltexte/2018/9952/>)
+
+Ahad N. Zehmakan.
+
+The 29th International Symposium on Algorithms and Computation ([ISAAC-18](<http://isaac2018.ie.nthu.edu.tw/>)), 2018. (CORE A)
+
+Best Student Paper Award
+
+#### [Majority Model on Random Regular Graphs](<https://link.springer.com/chapter/10.1007/978-3-319-77404-6_42>)
+
+[Bernd Gärtner](<https://people.inf.ethz.ch/gaertner/index.html>) and Ahad N. Zehmakan.
+
+The 13th Latin American Theoretical INformatics Symposium ([LATIN-18](<https://latin2018.dc.uba.ar/>)), 2018. (CORE B)
+
+:::

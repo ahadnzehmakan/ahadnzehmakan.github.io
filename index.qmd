@@ -1,0 +1,25 @@
+:::: {.profile}
+::: {.contact}
+![](portrait.jpg){fig-alt="Portrait of Ahad N. Zehmakan"}
+
+[ahadn.zehmakan@anu.edu.au](mailto:ahadn.zehmakan@anu.edu.au)  
+[Hanna Neumann Building, Room 2.18](https://goo.gl/maps/2uVk2SJfMmUq9r6KA)
+:::
+
+::: {.bio}
+# Ahad N. Zehmakan
+
+**Senior Lecturer**, School of Computing, The Australian National University  
+**Sub-Dean**, Student Experience, ANU College of Systems and Society
+
+I am a Senior Lecturer in the School of Computing at the Australian National University (ANU), where I lead the **Graph Intelligence Group**. I received my PhD in Computer Science from ETH Zurich in 2020.
+
+## Research interests
+
+My research focuses on developing algorithms and learning methods for graph-structured data and complex networked systems. My work spans graph algorithms, graph machine learning, graph data mining, and network science.
+
+More recently, my research has also focused on how LLMs and agentic systems can reason about and solve complex computational problems, particularly algorithmic problems on graphs.
+:::
+::::
+
+> “We can only see a short distance ahead, but we can see plenty there that needs to be done.” — Alan Turing

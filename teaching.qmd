@@ -1,0 +1,25 @@
+---
+title: Teaching
+---
+
+::: {.teaching .records}
+
+I am a convener of the following courses:
+
+- [COMP3600/COMP6466 (Algorithms)](<https://programsandcourses.anu.edu.au/2023/course/comp3600>) (2023, 2024, 2025, 2026)
+
+- [COMP4600/COMP8460 (Advanced Algorithms)](<https://programsandcourses.anu.edu.au/2024/course/comp4600>) (2024)
+
+- [COMP3710 (Topics in Computer Science)](<https://programsandcourses.anu.edu.au/2024/course/comp3710>) (2025)
+
+Previously, I had the opportunity to contribute to the teaching of the following courses at ETH Zurich as a (head) tutor:
+
+- Advanced Graph Algorithms and Optimization (2020)
+
+- Data Structures and Algorithms (2016, 2017, 2018)
+
+- Algorithms, Probability, and Computing. (2017, 2018, 2019)
+
+- Discrete Mathematics (2016)
+
+:::

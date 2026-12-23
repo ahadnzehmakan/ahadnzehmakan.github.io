@@ -1,0 +1,105 @@
+---
+title: Supervision
+---
+
+::: {.supervision .records}
+
+## Current
+
+- [Yunxiao Shi](<https://ancientshi.github.io/>), Research Fellow, 2026--now (Co-supervised with [Jing Jiang](<https://comp.anu.edu.au/people/jing-jiang/>))
+
+- [Ali Safarpoor Dehkordi](<https://scholar.google.com/citations?user=4l-AqfYAAAAJ&hl=en&oi=sra>), PhD Student, 2024--now (Primary Supervisor, Co-supervised with [Jiaojiao Jiang](<https://www.unsw.edu.au/staff/jiaojiao-jiang>) and [Mehwish Nasim](<https://research-repository.uwa.edu.au/en/persons/mehwish-nasim/>))
+
+- [Mohammad Shirzadi](<https://scholar.google.com/citations?user=KnmnDLgAAAAJ&hl=en>), PhD Student, 2024--now (Primary Supervisor, Co-supervised with [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>) and [Lexing Xie](<https://scholar.google.com.au/citations?user=u0xUDSoAAAAJ&hl=en>))
+
+- Zhewei Chen, PhD Student, 2025--now (Primary Supervisor, Co-supervised with [Jiaojiao Jiang](<https://www.unsw.edu.au/staff/jiaojiao-jiang>) and [Hao Zhu](<https://scholar.google.com/citations?user=cpee-44AAAAJ&hl=en>))
+
+- Hongsheng Zhang, PhD Student, 2025--now (Primary Supervisor, Co-supervised with [Graham Williams](<https://comp.anu.edu.au/people/graham-williams/>) and [Dawei Chen](<https://comp.anu.edu.au/people/dawei-chen/>))
+
+- [Sara Sameer](<https://saraasameer.github.io/>), PhD Student, 2026--now (Primary Supervisor, Co-supervised with [Dongwoo Kim](<https://dongwookim-ml.github.io/>) and [Piotr Koniusz)](<https://www.koniusz.com/>)
+
+- [Dannong (Daniel) Xu](<https://scholar.google.com/citations?hl=en&user=zPEqPfUAAAAJ>), PhD Student, 2026--now (Primary Supervisor, Co-supervised with [Jing Jiang](<https://comp.anu.edu.au/people/jing-jiang/>))
+
+- [Ying Zhang](<https://jjydxfs.github.io/academic/>), PhD Student, 2026--now (Co-supervised with [Jing Jiang](<https://comp.anu.edu.au/people/jing-jiang/>) and [Lexing Xie](<https://scholar.google.com.au/citations?user=u0xUDSoAAAAJ&hl=en>))
+
+- Frederic Clarke, PhD Student, 2025--now (Co-supervised with [Kerry Taylor](<https://comp.anu.edu.au/people/kerry-taylor/>) and Anders Holmberg)
+
+- Jinghang Feng, PhD Student, 2026--now (Co-supervised with [Benjamin Schwessinger](<https://biology.anu.edu.au/people/benjamin-schwessinger>), [Minh Bui](<https://comp.anu.edu.au/people/minh-bui/>) and [Eduardo Eyras](<https://jcsmr.anu.edu.au/people/professor-eduardo-eyras>))
+
+- Yucheng Lin, MPhil Student (UNSW), 2025--now (Co-supervised with [Jiaojiao Jiang](<https://research.unsw.edu.au/people/dr-jiaojiao-jiang>) and [Jiankun Hu](<https://research.unsw.edu.au/people/professor-jiankun-hu>))
+
+- Livi Antony, B.Sc. Student (honours), 2026--now (Co-supervised with [Jing Jiang](<https://comp.anu.edu.au/people/jing-jiang/>))
+
+- Lance Milligan, B.Sc. Student, 2026--now
+
+## Prospective Students
+
+### PhD Students
+
+I always look for motivated PhD students. If you are interested in doing your PhD under my supervision, please send me a copy of your CV and your transcripts.
+
+### B.Sc. and M.Sc. Students
+
+If you are an ANU student interested in doing research with me, please feel free to contact me about available research projects. When contacting me, please include the following: (1) which aspects of my research interest you; (2) what type of research project you are looking for, such as a 6-unit, 12-unit, or 24-unit project; and (3) a copy of your transcript. Please see below for two examples of current projects:
+
+- [LLM-Based Simulation and Analysis of Social Systems](<https://comp.anu.edu.au/study/projects/llm-based-simulation-and-analysis-of-social-systems/>)
+
+- [How Residual Strength Affects Prediction Error and Generalization in Graph Neural Networks?](<https://comp.anu.edu.au/study/projects/adaptive-residual-connection-in-graph-neural-networks/>)
+
+- [Edge Rewiring to Tune Polarization Thresholds in Opinion Dynamics](<https://comp.anu.edu.au/study/projects/edge-rewiring-to-tune-polarization-thresholds-in-opinion-dynamics/>)
+
+### ICPC Participants
+
+If you are interested in participating in the International Collegiate Programming Contest ([ICPC](<https://icpc.global/>)), feel free to contact me. I am coaching the teams participating from the ANU.
+
+## Past Students
+
+- [Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), PhD Student, 2023--2026 (Co-supervised with [Qing Wang](<https://comp.anu.edu.au/people/qing-wang/>) and [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>)) (-> Postdoc at University of Melbourne)
+
+- Arsh Chawla, B.Sc. Student, 2025 (Co-supervised with [Gavin Huttley](<https://scholar.google.com.au/citations?user=hVwLdqIAAAAJ&hl=en>))
+
+- Jay Im, PhB student, 2025. (Co-supervised with [Gavin Huttley](<https://scholar.google.com.au/citations?user=hVwLdqIAAAAJ&hl=en>))
+
+- Ari Gilchrist, PhB Student, 2025.
+
+- John Larkin, B.Sc. Student, 2024 (-> PhD at Heidelberg University)
+
+- Vijey Vijendran, B.Sc. Student (honours), 2024 (-> PhD at NUS)
+
+- Philip Caisip, B.Sc. Student, 2024
+
+- Hemant Kumar Gehlot, M.Sc. Student, 2024
+
+- Kaloosh Verrell, B.Sc. Student, 2023
+
+- Sining Li, M.Sc. Student, 2023 (-> PhD at ANU)
+
+- Paras Stefanopoulos, B.Sc. Student, 2023
+
+- Timothy Horscroft, PhB Student (honours), 2023
+
+- Monika Paramarthika, M.Sc. Student, 2023 (FRT program)
+
+- [Abhiram Manohara](<https://abhirammanohara.github.io/>), B.Sc. Student, 2023 (FRT program) (-> PhD at Purdue University)
+
+- Kushvind Maurya, B.Sc. Student, 2022--2023 (remote)
+
+- Sourin Chatterjee, M.Sc. Student, 2022--2023 (remote) (-> PhD at Aix-Marseille University)
+
+- Yiqi Li, B.Sc. Student, 2022--2023
+
+- Robert McArthur, B.Sc. (honours), 2022--2023 (ANU Medal, -> PhD at University of Melbourne)
+
+- Raymond Horley, PhB Student, 2022
+
+- Charlotte Out, M.Sc. Student, ETH Zurich, 2020--2021(-> PhD at University of Cambridge)
+
+- Nicolas Emmenegger, M.Sc. Student, ETH Zurich, 2020--2021 (-> PhD at MIT)
+
+- Swaneet K. Sahoo, M.Sc. Student, 2019, ETH Zurich
+
+- Clemens Jeger, M.Sc. Student, 2018, ETH Zurich
+
+- Laurin Köhler-Schindler, B.Sc. Student, ETH Zurich, 2017 (-> PhD at ETH Zurich)
+
+:::

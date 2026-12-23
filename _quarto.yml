@@ -1,0 +1,26 @@
+project:
+  type: website
+website:
+  title: Ahad N. Zehmakan
+  navbar:
+    title: false
+    search: false
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Supervision
+        href: supervision.qmd
+      - text: Service
+        href: service.qmd
+      - text: News
+        href: news.qmd
+format:
+  html:
+    css: style.css
+    toc: false
+    page-layout: full
+    anchor-sections: false
