@@ -54,7 +54,7 @@ title: News
 
 - (Apr 2025) Our paper "[A First Principles Approach to Trust-Based Recommendation Systems in Social Networks](<https://www.sciencedirect.com/science/article/pii/S2468696425000163>)" was accepted in [OSNEM](<https://www.sciencedirect.com/journal/online-social-networks-and-media>). Big Congrats to Paras and Sourin.
 
-- (Mar 2025) Very excited to visit the [Institute of Theoretical Computer Science](<https://ti.inf.ethz.ch/index.html>) at ETH Zurich and give a talk in the beloved long-standing [Mittagssemina](<https://ti.inf.ethz.ch/ew/mise/mittagssem.html?action=show&what=abstract&id=0119ad63caf28eb64815f0385a3f55a4eb7c110a>)r.
+- (Mar 2025) Very excited to visit the [Institute of Theoretical Computer Science](<https://ti.inf.ethz.ch/index.html>) at ETH Zürich and give a talk in the beloved long-standing [Mittagssemina](<https://ti.inf.ethz.ch/ew/mise/mittagssem.html?action=show&what=abstract&id=0119ad63caf28eb64815f0385a3f55a4eb7c110a>)r.
 
 - (Mar 2025) Our paper "[Efficient Algorithms for Minimizing the Kirchhoff Index via Adding Edges](<https://arxiv.org/abs/2503.21409>)" was accepted in [TKDE](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69>). Big Congrats to Xiaotian.
 

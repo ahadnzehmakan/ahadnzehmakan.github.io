@@ -12,7 +12,7 @@ I am a convener of the following courses:
 
 - [COMP3710 (Topics in Computer Science)](<https://programsandcourses.anu.edu.au/2024/course/comp3710>) (2025)
 
-Previously, I had the opportunity to contribute to the teaching of the following courses at ETH Zurich as a (head) tutor:
+Previously, I had the opportunity to contribute to the teaching of the following courses at ETH Zürich as a (head) tutor:
 
 - Advanced Graph Algorithms and Optimization (2020)
 

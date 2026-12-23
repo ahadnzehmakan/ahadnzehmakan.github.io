@@ -12,7 +12,7 @@
 **Senior Lecturer**, School of Computing, The Australian National University  
 **Sub-Dean**, Student Experience, ANU College of Systems and Society
 
-I am a Senior Lecturer in the School of Computing at the Australian National University (ANU), where I lead the **Graph Intelligence Group**. I received my PhD in Computer Science from ETH Zurich in 2020.
+I am a Senior Lecturer in the School of Computing at the Australian National University (ANU), where I lead the **Graph Intelligence Group**. I received my PhD in Computer Science from ETH Zürich in 2020.
 
 ## Research interests
 
