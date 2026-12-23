@@ -127,3 +127,53 @@ dialog button{display:block;cursor:pointer}
 dialog img{display:block;width:100%;height:min(52vh,510px);object-fit:contain;margin:16px 0}
 dialog p{margin:0;font-size:14px}
 @media(max-width:680px){.Publications article:not([hidden]){display:flex;flex-direction:column;align-items:stretch;gap:15px}.Publications .thumb{max-width:255px;margin:auto}.thumb img{height:118px}}
+/* Academic records */
+.recognition{display:inline-flex;gap:6px;align-items:center;color:#774608;background:#fff3d6;padding:4px 10px;border-radius:5px;font-size:13px;font-weight:650;vertical-align:middle}
+.Publications .recognition svg{width:18px;height:18px}
+.recognition.nomination{background:#eaf0f6;color:#324e6a}
+.Publications article:target{background:#f4faf9;outline:10px solid #f4faf9}
+.only{display:inline-flex;gap:8px;font-size:14px;align-items:center;cursor:pointer}
+.only input{min-width:auto;flex:none;accent-color:var(--sea);height:17px;width:17px}
+.filter{gap:16px}
+.filter output{font-size:14px}
+.Awards .entry{display:grid;grid-template-columns:65px 1fr;gap:14px;padding:17px 0;border-top:1px solid var(--border)}
+.entry time,.course>b,.primary,.destination,.Service tbody th{color:var(--sea);font-weight:620}
+.entry small,.Teaching small,#past-students small{display:block;font:14px/1.55 Inter,sans-serif;color:#50677b;margin:4px 0 0}
+.entry .recognition{margin-left:5px}
+.course{padding:26px 0;border-top:1px solid var(--border)}
+.course>b,.schedule{font-size:13px;letter-spacing:.02em}
+main.Teaching .course h3{margin:6px 0 10px;font-size:26px}
+.course p{margin:8px 0 14px;max-width:76ch}
+.schedule{display:inline-block;padding:5px 10px;background:#e7f5f1;color:#085e59;margin-top:9px;border-radius:4px}
+.callout{background:#f4f8fa;padding:14px 18px;border-left:3px solid var(--sea)}
+.Teaching article{padding:15px 0}
+.Service table{border-collapse:collapse;width:100%;font-size:15px}
+.Service th,.Service td{padding:15px 14px;border-bottom:1px solid var(--border);text-align:left}
+.Service thead{background:#edf4f5;color:var(--ink)}
+.explain{font-size:14px}
+.Service ul{columns:2;column-gap:35px}
+.Service li{break-inside:avoid}
+#current .cohort>h3{font-size:20px;margin:30px 0 12px;font-family:var(--serif)}
+#current .cohort:first-of-type ul{grid-template-columns:1fr}
+.primary{display:block;margin:3px 0 0;font-size:12px}
+.notes b,.destination span{display:block;font-size:12px;letter-spacing:.045em;color:#50677b;font-weight:550;margin-bottom:4px}
+#past-students ul{padding:0}
+#past-students li:not([hidden]){display:grid;grid-template-columns:55% 1fr;gap:16px;align-items:center;border-top:1px solid var(--border);padding:14px 0}
+.destination{font-size:14px;background:#edf8f5;border-radius:5px;padding:8px 14px}
+details{border-top:1px solid var(--border);padding:15px 0}
+summary{cursor:pointer;color:var(--sea);font-weight:600}
+.feed article>span{font-size:20px}
+@media(max-width:1080px){nav{gap:14px}.brand{font-size:19px}}
+@media(max-width:760px){
+.Service ul{columns:1}
+.Service table,.Service tbody,.Service td,.Service th{display:block}
+.Service thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+.Service tr{display:block;padding:10px 0;border-bottom:1px solid var(--border)}
+.Service td,.Service th{padding:4px 0;border:0}
+.Service td{display:grid;grid-template-columns:100px 1fr;gap:6px}
+.Service td:before{content:attr(data-label);color:#52667a;font-size:13px}
+#past-students li:not([hidden]){grid-template-columns:1fr;gap:8px}
+.Awards .entry{grid-template-columns:44px 1fr;gap:8px}
+.entry .recognition{margin:4px 0}
+.Teaching article{gap:0}
+}
