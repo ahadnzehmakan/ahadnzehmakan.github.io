@@ -20,3 +20,13 @@ blockquote{font:italic 18px/1.6 Georgia;color:#526576;border:0;border-top:1px so
 .publications h4{font-size:1.12rem;line-height:1.4;border-top:1px solid #dbe4eb;padding-top:1.15rem;margin-bottom:.35rem}
 .publications p{margin-bottom:.2em;font-size:.95rem}
 .news li{padding-bottom:.9rem;border-bottom:1px solid #dae3e6}
+.latest{max-width:1020px;margin:3rem auto 0;color:#26384a}
+.latest h2{font-size:1.45rem}
+.latest ul{list-style:none;padding:0}
+.latest li p,.latest li:not(:has(p)){display:flex;align-items:center;gap:1.1rem}
+.latest li{padding:.85rem 0;border-bottom:1px solid #e2e9ee}
+.latest li p{margin:0}
+.stamp{flex:none;text-align:center;width:54px;background:#eef3f6;border-radius:5px;overflow:hidden;font-size:.85rem;font-weight:600}
+.stamp span{display:block;padding:2px}
+.month{background:#23394c;color:white;text-transform:uppercase;letter-spacing:.06em}
+.latest>p:last-child{text-align:right;font-weight:600}
