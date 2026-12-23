@@ -12,7 +12,7 @@ title: Supervision
 
 - [Mohammad Shirzadi](<https://scholar.google.com/citations?user=KnmnDLgAAAAJ&hl=en>), PhD Student, 2024--now (Primary Supervisor, Co-supervised with [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>) and [Lexing Xie](<https://scholar.google.com.au/citations?user=u0xUDSoAAAAJ&hl=en>))
 
-- Zhewei Chen, PhD Student, 2025--now (Primary Supervisor, Co-supervised with [Jiaojiao Jiang](<https://www.unsw.edu.au/staff/jiaojiao-jiang>) and [Hao Zhu](<https://scholar.google.com/citations?user=cpee-44AAAAJ&hl=en>))
+- Zhewei Chen, PhD Student, 2025--now (Primary Supervisor, Co-supervised with [Hao Zhu](<https://scholar.google.com/citations?user=cpee-44AAAAJ&hl=en>) and [Jiaojiao Jiang](<https://www.unsw.edu.au/staff/jiaojiao-jiang>))
 
 - Hongsheng Zhang, PhD Student, 2025--now (Primary Supervisor, Co-supervised with [Graham Williams](<https://comp.anu.edu.au/people/graham-williams/>) and [Dawei Chen](<https://comp.anu.edu.au/people/dawei-chen/>))
 
