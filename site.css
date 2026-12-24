@@ -208,3 +208,17 @@ td:nth-child(2) .venues span{background:#def2ef;color:#075c58}
 .Service td{grid-template-columns:82px 1fr}
 .venues small{width:82px}
 }
+
+/* Keep the original portrait intact and trim excess headroom. */
+.portrait-frame {
+  display: block;
+  overflow: hidden;
+  border-radius: 4px;
+  justify-self: center;
+  max-width: 100%;
+}
+.portrait-frame img {
+  display: block;
+  transform: scale(1.44);
+  transform-origin: 50% 41%;
+}
