@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="10" fill="#142b44"/>
+  <path d="M12 14H36V36H12Z" fill="none" stroke="#74cfc7" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#79e1d1">
+    <circle cx="36" cy="14" r="5"/>
+    <circle cx="12" cy="36" r="5"/>
+  </g>
+  <g id="bot">
+    <path d="M12 5V9" stroke="white" stroke-width="2.5"/>
+    <circle cx="12" cy="4" r="2.3" fill="#79e1d1"/>
+    <rect x="2" y="7" width="20" height="15" rx="5" fill="white"/>
+    <path d="M8.5 13v3M15.5 13v3" stroke="#142b44" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <use href="#bot" x="24" y="22"/>
+</svg>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahadnzehmakan.github.io/sitemap.xml
