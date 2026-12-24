@@ -6,6 +6,16 @@ title: Publications
 
 ## Recent Publications
 
+<details class="pub-guide">
+<summary>Publication venues and author order</summary>
+<dl>
+<dt>Venues</dt><dd>Leading conferences are primary publication venues in computer science. The papers listed here are full research papers. Workshop papers are excluded.</dd>
+<dt>Since 2023</dt><dd>Authors are generally listed in order of contribution. When I am listed last, I was the primary supervisor.</dd>
+<dt>Before 2023</dt><dd>Authors were generally listed alphabetically.</dd>
+</dl>
+</details>
+
+
 ### 2027
 
 #### Counterfactual Supervision for Adaptive Propagation Controls in Graph Neural Networks
