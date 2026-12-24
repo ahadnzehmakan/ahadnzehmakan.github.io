@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 130" stroke-linejoin="round"><path d="M174 65L164 97" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M164 97L137 116" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M137 116L103 116" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M103 116L76 97" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M76 97L66 65" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M66 65L76 33" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M76 33L103 14" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M103 14L137 14" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M137 14L164 33" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M164 33L174 65" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M174 65L66 65" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M164 97L76 33" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M137 116L103 14" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M103 116L137 14" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><path d="M76 97L164 33" stroke="#193b60" stroke-width="1.6" stroke-dasharray="none" fill="none"/><circle cx="174" cy="65" r="6" fill="#08857f" stroke="white" stroke-width="1.4"/><circle cx="164" cy="97" r="6" fill="#e9a836" stroke="white" stroke-width="1.4"/><circle cx="137" cy="116" r="6" fill="#08857f" stroke="white" stroke-width="1.4"/><circle cx="103" cy="116" r="6" fill="#08857f" stroke="white" stroke-width="1.4"/><circle cx="76" cy="97" r="6" fill="#e9a836" stroke="white" stroke-width="1.4"/><circle cx="66" cy="65" r="6" fill="#e9a836" stroke="white" stroke-width="1.4"/><circle cx="76" cy="33" r="6" fill="#08857f" stroke="white" stroke-width="1.4"/><circle cx="103" cy="14" r="6" fill="#e9a836" stroke="white" stroke-width="1.4"/><circle cx="137" cy="14" r="6" fill="#193b60" stroke="white" stroke-width="1.4"/><circle cx="164" cy="33" r="6" fill="#08857f" stroke="white" stroke-width="1.4"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 130"><title>Majority model on a 3-regular graph</title><path stroke="#456787" stroke-width="2" d="M204 65L193 92"/>
+<path stroke="#456787" stroke-width="2" d="M193 92L162 112"/>
+<path stroke="#456787" stroke-width="2" d="M162 112L120 119"/>
+<path stroke="#456787" stroke-width="2" d="M120 119L78 112"/>
+<path stroke="#456787" stroke-width="2" d="M78 112L47 92"/>
+<path stroke="#456787" stroke-width="2" d="M47 92L36 65"/>
+<path stroke="#456787" stroke-width="2" d="M36 65L47 38"/>
+<path stroke="#456787" stroke-width="2" d="M47 38L78 18"/>
+<path stroke="#456787" stroke-width="2" d="M78 18L120 11"/>
+<path stroke="#456787" stroke-width="2" d="M120 11L162 18"/>
+<path stroke="#456787" stroke-width="2" d="M162 18L193 38"/>
+<path stroke="#456787" stroke-width="2" d="M193 38L204 65"/>
+<path stroke="#456787" stroke-width="2" d="M204 65L78 112"/>
+<path stroke="#456787" stroke-width="2" d="M193 92L78 18"/>
+<path stroke="#456787" stroke-width="2" d="M162 112L36 65"/>
+<path stroke="#456787" stroke-width="2" d="M120 119L162 18"/>
+<path stroke="#456787" stroke-width="2" d="M47 92L120 11"/>
+<path stroke="#456787" stroke-width="2" d="M47 38L193 38"/>
+<circle cx="204" cy="65" r="7" fill="#e7a533"/>
+<circle cx="193" cy="92" r="7" fill="#008681"/>
+<circle cx="162" cy="112" r="7" fill="#008681"/>
+<circle cx="120" cy="119" r="7" fill="#e7a533"/>
+<circle cx="78" cy="112" r="7" fill="#008681"/>
+<circle cx="47" cy="92" r="7" fill="#e7a533"/>
+<circle cx="36" cy="65" r="7" fill="#e7a533"/>
+<circle cx="47" cy="38" r="7" fill="#008681"/>
+<circle cx="78" cy="18" r="7" fill="#e7a533"/>
+<circle cx="120" cy="11" r="7" fill="#008681"/>
+<circle cx="162" cy="18" r="7" fill="#008681"/>
+<circle cx="193" cy="38" r="7" fill="#008681"/>
+</svg>
