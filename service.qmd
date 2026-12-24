@@ -48,7 +48,7 @@ title: Service
 
 - PC member in IJCAI-2023
 
-I also regularly serve as a reviewer for computer science and mathematics journals such as:
+Regular reviewer for the following computer science and mathematics journals.
 
 - [IEEE Transactions on Knowledge and Data Engineering (TKDE)](<https://www.computer.org/csdl/journal/tk>)
 
@@ -62,7 +62,7 @@ I also regularly serve as a reviewer for computer science and mathematics journa
 
 ## Service to ANU
 
-- [2026–present] Sub-Dean, Student Experience, ANU College of Systems and Society. I lead initiatives to improve the student experience across the College, working with student representatives and staff on policy, academic integrity and appeals.
+- [2026–present] Sub-Dean, Student Experience, ANU College of Systems and Society. Leads College-wide initiatives to improve the student experience. Works with student representatives and staff on policy, academic integrity and appeals.
 
 - [2025–present] Member, Recognition and Elevation Committee, ANU School of Computing
 
