@@ -54,9 +54,9 @@ If you are interested in participating in the International Collegiate Programmi
 
 - [Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), PhD Student, 2023--2026 (Co-supervised with [Qing Wang](<https://comp.anu.edu.au/people/qing-wang/>) and [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>)) (-> Postdoc at University of Melbourne)
 
-- [Yucheng Lin](<https://orcid.org/0009-0001-4504-2488>), MPhil Student (UNSW), started in 2025 (Co-supervised with [Jiaojiao Jiang](<https://research.unsw.edu.au/people/dr-jiaojiao-jiang>) and [Jiankun Hu](<https://research.unsw.edu.au/people/professor-jiankun-hu>))
+- Yucheng Lin, MPhil Student (UNSW), started in 2025 (Co-supervised with [Jiaojiao Jiang](<https://research.unsw.edu.au/people/dr-jiaojiao-jiang>) and [Jiankun Hu](<https://research.unsw.edu.au/people/professor-jiankun-hu>))
 
-- [Arsh Chawla](<https://orcid.org/0009-0005-0571-1332>), B.Sc. Student, 2025 (Co-supervised with [Gavin Huttley](<https://scholar.google.com.au/citations?user=hVwLdqIAAAAJ&hl=en>))
+- Arsh Chawla, B.Sc. Student, 2025 (Co-supervised with [Gavin Huttley](<https://scholar.google.com.au/citations?user=hVwLdqIAAAAJ&hl=en>))
 
 - Jay Im, PhB Student, 2025 (Co-supervised with [Gavin Huttley](<https://scholar.google.com.au/citations?user=hVwLdqIAAAAJ&hl=en>))
 
@@ -72,7 +72,7 @@ If you are interested in participating in the International Collegiate Programmi
 
 - Kaloosh Verrell, B.Sc. Student, 2023
 
-- [Sining Li](<https://github.com/Sining-Li>), M.Sc. Student, 2023 (-> PhD at ANU)
+- Sining Li, M.Sc. Student, 2023 (-> PhD at ANU)
 
 - [Paras Stefanopoulos](<https://github.com/pstefa1707>), B.Sc. Student, 2023
 
@@ -82,7 +82,7 @@ If you are interested in participating in the International Collegiate Programmi
 
 - [Abhiram Manohara](<https://abhirammanohara.github.io/>), B.Sc. Student, 2023 (FRT program) (-> PhD at Purdue University)
 
-- [Khushvind Maurya](<https://github.com/khushvind>), B.Sc. Student, 2022--2023 (remote)
+- Khushvind Maurya, B.Sc. Student, 2022--2023 (remote)
 
 - [Sourin Chatterjee](<https://scholar.google.com/citations?user=0MwymWwAAAAJ>), M.Sc. Student, 2022--2023 (remote) (-> PhD at Aix-Marseille University)
 
@@ -98,7 +98,7 @@ If you are interested in participating in the International Collegiate Programmi
 
 - Swaneet K. Sahoo, M.Sc. Student, 2019, ETH Zürich
 
-- [Clemens Jeger](<https://openalex.org/A5006473376>), M.Sc. Student, 2018, ETH Zürich
+- Clemens Jeger, M.Sc. Student, 2018, ETH Zürich
 
 - [Laurin Köhler-Schindler](<https://orcid.org/0000-0003-4268-3084>), B.Sc. Student, ETH Zürich, 2017 (-> PhD at ETH Zürich)
 
