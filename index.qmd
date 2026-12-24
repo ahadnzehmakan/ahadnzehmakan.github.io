@@ -16,9 +16,9 @@ I am a Senior Lecturer in the School of Computing at the Australian National Uni
 
 ## Research interests
 
-My research focuses on developing algorithms and learning methods for graph-structured data and complex networked systems. My work spans graph algorithms, graph machine learning, graph data mining, and network science.
+My research focuses on developing algorithms and learning methods for graph-structured data and complex networked systems. My work spans graph algorithms, graph machine learning, multi-agent systems, graph data mining, and network science.
 
-More recently, I’ve been studying how large language models (LLMs) and multi-agent systems can reason about and solve complex algorithmic and data science problems.
+More recently, I’ve been studying how large language models (LLMs) and teams of AI agents can reason about and solve complex algorithmic and data science problems.
 :::
 ::::
 
