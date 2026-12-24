@@ -30,11 +30,11 @@ More recently, my research has also focused on how LLMs and agentic systems can 
 
 - [[Nov]{.month} [2026]{.year}]{.stamp} [Two of our papers have been accepted at AAAI 2027! Big congratulations to Mohammad and Ali. Very proud of you both!]{.update}
 
-- [[Nov]{.month} [2026]{.year}]{.stamp} [Our paper "Learning Graph-Conditioned Predictors in Weight Space" was accepted in [KDD-2027](<https://kdd2027.kdd.org/>). Big Congrats to Zhewei.]{.update}
+- [[Nov]{.month} [2026]{.year}]{.stamp} [Our paper "Learning Graph-Conditioned Predictors in Weight Space" was accepted at [KDD 2027](<https://kdd2027.kdd.org/>). Big congratulations to Zhewei.]{.update}
 
 - [[Sep]{.month} [2026]{.year}]{.stamp} [Two of our papers have been accepted at NeurIPS 2026! Big congratulations to Zhewei, Asela, and everyone else involved.]{.update}
 
-- [[Sep]{.month} [2026]{.year}]{.stamp} [Our paper "Quantifying and Minimizing Perception Gap in Social Networks" was accepted in [TKDE](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69>). Big Congrats to Hemant and Mohammad.]{.update}
+- [[Sep]{.month} [2026]{.year}]{.stamp} [Our paper "Quantifying and Minimizing Perception Gap in Social Networks" was accepted for publication in [TKDE](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69>). Big congratulations to Hemant and Mohammad.]{.update}
 
 [More news →](news.qmd)
 

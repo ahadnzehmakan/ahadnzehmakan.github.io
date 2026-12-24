@@ -6,9 +6,13 @@ title: Teaching
 
 I am a convener of the following courses:
 
-- [COMP3600/COMP6466 (Algorithms)](<https://programsandcourses.anu.edu.au/2023/course/comp3600>) (2023, 2024, 2025, 2026)
+- **Algorithms** ([COMP3600](https://programsandcourses.anu.edu.au/2027/course/comp3600) / [COMP6466](https://programsandcourses.anu.edu.au/2027/course/comp6466)) — Sole convener, Semester 2, 2027 (upcoming). Co-convener, Semester 2, 2023, 2024, 2025, and 2026.
 
-- [COMP4600/COMP8460 (Advanced Algorithms)](<https://programsandcourses.anu.edu.au/2024/course/comp4600>) (2024)
+  Algorithm design and analysis, including sorting, searching, heaps, binary search trees, greedy algorithms, dynamic programming, and time and space complexity.
+
+- **Advanced Algorithms** ([COMP4600](https://programsandcourses.anu.edu.au/2027/course/comp4600) / [COMP8460](https://programsandcourses.anu.edu.au/2027/course/comp8460)) — Sole convener, Semester 1, 2027 (upcoming). Sole convener, Semester 1, 2024.
+
+  Approximation, randomised, parallel, distributed and online algorithms, with performance guarantees derived using graph theory, probability and algebra.
 
 - [COMP3710 (Topics in Computer Science)](<https://programsandcourses.anu.edu.au/2024/course/comp3710>) (2025)
 
