@@ -4,39 +4,39 @@ title: News
 
 ::: {.news .records}
 
-- (Dec 2026) Our paper "Counterfactual Supervision for Adaptive Propagation Controls in Graph Neural Networks" has been accepted at ICLR 2027! Big congratulations to Asela and everyone else involved.
+- (Dec 2026) Our paper "[Counterfactual Supervision for Adaptive Propagation Controls in Graph Neural Networks](<publications.html#iclr-2027>)" has been accepted at [ICLR 2027](<https://iclr.cc/Conferences/2027>)! Big congratulations to Asela and everyone else involved.
 
-- (Nov 2026) Two of our papers have been accepted at AAAI 2027! Big congratulations to Mohammad and Ali. Very proud of you both!
+- (Nov 2026) [Two of our papers](<publications.html#aaai-2027>) have been accepted at [AAAI 2027](<https://aaai.org/conference/aaai/aaai-27/>)! Big congratulations to Mohammad and Ali. Very proud of you both!
 
-- (Nov 2026) Our paper "Learning Graph-Conditioned Predictors in Weight Space" was accepted at [KDD 2027](<https://kdd2027.kdd.org/>). Big congratulations to Zhewei.
+- (Nov 2026) Our paper "[Learning Graph-Conditioned Predictors in Weight Space](<https://arxiv.org/abs/2611.19250>)" was accepted at [KDD 2027](<https://kdd2027.kdd.org/>). Big congratulations to Zhewei.
 
-- (Sep 2026) Two of our papers have been accepted at NeurIPS 2026! Big congratulations to Zhewei, Asela, and everyone else involved.
+- (Sep 2026) [Two of our papers](<publications.html#neurips-2026>) have been accepted at [NeurIPS 2026](<https://neurips.cc/Conferences/2026>)! Big congratulations to Zhewei, Asela, and everyone else involved.
 
-- (Sep 2026) Our paper "Quantifying and Minimizing Perception Gap in Social Networks" was accepted for publication in [TKDE](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69>). Big congratulations to Hemant and Mohammad.
+- (Sep 2026) Our paper "[Quantifying and Minimizing Perception Gap in Social Networks](<https://arxiv.org/abs/2511.12106>)" was accepted for publication in [TKDE](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69>). Big congratulations to Hemant and Mohammad.
 
 - (Sep 2026) [Yunxiao Shi](<https://ancientshi.github.io/>) has joined us as a Postdoctoral Research Fellow. He will be working with [Jing Jiang](<https://comp.anu.edu.au/people/jing-jiang/>) and me on an ARC Discovery Project. Welcome on board, Yunxiao!
 
 - (Aug 2026) [Dannong (Daniel) Xu](<https://scholar.google.com/citations?hl=en&user=zPEqPfUAAAAJ>) has joined us as a PhD student. He will be working with [Jing Jiang](<https://comp.anu.edu.au/people/jing-jiang/>) and me on an ARC Discovery Project. Welcome on board, Daniel!
 
-- (Aug 2026) I’ll be serving as Sub-Dean, Student Experience, in the ANU College of Systems and Society. I’m very excited to take on this role and contribute to enhancing the student experience across the College.
+- (Aug 2026) I’ll be serving as [Sub-Dean, Student Experience](<service.html#sub-dean>), in the ANU College of Systems and Society. I’m very excited to take on this role and contribute to enhancing the student experience across the College.
 
-- (Aug 2026) Our paper "JECHO: Scalable Echo Chamber Detection via Jaccard-based Homophily and Seed Expansion" was accepted at [CIKM 2026](<https://cikm2026.diag.uniroma1.it/>). Big congratulations to Ali.
+- (Aug 2026) Our paper "[JECHO: Scalable Echo Chamber Detection via Jaccard-based Homophily and Seed Expansion](<https://arxiv.org/abs/2608.21957>)" was accepted at [CIKM 2026](<https://cikm2026.diag.uniroma1.it/>). Big congratulations to Ali.
 
 - (Jun 2026) I will be serving as an Area Chair for [IJCNN 2027](<https://ijcnn.org/2027>).
 
 - (Jun 2026) [Ying Zhang](<https://jjydxfs.github.io/academic/>) has joined us as a PhD student. She will be working with [Jing Jiang](<https://comp.anu.edu.au/people/jing-jiang/>) and me on an ARC Discovery Project. Welcome to ANU, Ying!
 
-- (May 2026) Our paper "Invariant-Stratified Propagation for Expressive Graph Neural Networks" was accepted at [KDD 2026](<https://kdd2026.kdd.org/>). Big congratulations to Asela.
+- (May 2026) Our paper "[Invariant-Stratified Propagation for Expressive Graph Neural Networks](<https://arxiv.org/pdf/2603.01388>)" was accepted at [KDD 2026](<https://kdd2026.kdd.org/>). Big congratulations to Asela.
 
 - (Apr 2026) [Sara Sameer](<https://saraasameer.github.io/>) joined our team as a PhD student. Welcome on board, Sara!
 
-- (Feb 2026) Our paper "Fast Estimation of Pairwise Biharmonic Distance on Graphs" was accepted at [SIGMOD 2026](<https://2026.sigmod.org/>). Big congratulations to Changan.
+- (Feb 2026) Our paper "[Fast Estimation of Pairwise Biharmonic Distance on Graphs](<https://dl.acm.org/doi/10.1145/3802058>)" was accepted at [SIGMOD 2026](<https://2026.sigmod.org/>). Big congratulations to Changan.
 
 - (Jan 2026) I'll be attending [AAAI 2026](<https://aaai.org/conference/aaai/aaai-26/>) in Singapore and look forward to meeting and connecting with researchers in the field.
 
 - (Jan 2026) I am serving as a Senior PC member for [IJCAI-ECAI 2026](<https://2026.ijcai.org/>).
 
-- (Nov 2025) Two of our papers on message passing in GNNs have been accepted at [AAAI 2026](<https://aaai.org/conference/aaai/aaai-26/>). Big congratulations to Mohammad, Asela, and Ali.
+- (Nov 2025) [Two of our papers](<publications.html#aaai-2026>) on message passing in GNNs have been accepted at [AAAI 2026](<https://aaai.org/conference/aaai/aaai-26/>). Big congratulations to Mohammad, Asela, and Ali.
 
 - (Oct 2025) Excited to give a talk in the [Applied Mathematics Seminar](<https://www.maths.usyd.edu.au/u/SemConf/Applied.html>) at the University of Sydney.
 
@@ -66,13 +66,13 @@ title: News
 
 - (Dec 2024) Our paper "[DeepSN: A Sheaf Neural Framework for Influence Maximization](<https://ojs.aaai.org/index.php/AAAI/article/view/33888>)" was accepted at [AAAI 2025](<https://aaai.org/conference/aaai/aaai-25/>). Big congratulations to Asela.
 
-- (Nov 2024) Excited to give an invited talk at the Cybersecurity and Trustworthy Systems Researchers Meet at UNSW.
+- (Nov 2024) Excited to give an invited talk at the Cybersecurity and Trustworthy Systems Researchers Meet at [UNSW](<https://www.unsw.edu.au/engineering/our-schools/computer-science-and-engineering>).
 
 - (Oct 2024) [Our paper](<https://arxiv.org/pdf/2410.22577>) on stubborn agents in the FJ model will appear in [WSDM 2025](<https://www.wsdm-conference.org/2025/>). Big congratulations to Mohammad.
 
 - (Sep 2024) [Our paper](<https://www.frontiersin.org/journals/molecular-biosciences/articles/10.3389/fmolb.2024.1432495/full>) on phylogenetic trees was accepted by [Frontiers in Molecular Biosciences](<https://www.frontiersin.org/journals/molecular-biosciences>). Congrats to Robert.
 
-- (Sep 2024) I will be attending the ICPC World Finals in Astana as a coach. Congrats to our team.
+- (Sep 2024) I will be attending the [ICPC World Finals](<https://icpc.global/worldfinals>) in Astana as a coach. Congrats to our team.
 
 - (Aug 2024) I will be serving as a PC member for [AAMAS 2025](<https://aamas2025.org/>).
 
