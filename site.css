@@ -273,3 +273,6 @@ h1,h2,h3,h4 { text-wrap: balance; }
 @media(prefers-reduced-motion: reduce) {
   nav a, .back-top { transition: none; }
 }
+
+.core-star { white-space: nowrap; }
+.core-star sup { font-size: .88em; line-height: 0; vertical-align: .26em; }

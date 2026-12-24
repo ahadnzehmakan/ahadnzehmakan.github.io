@@ -12,25 +12,25 @@ title: Publications
 
 [Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), [Deshani Geethika Poddenige](<https://scholar.google.com/citations?user=QSZaMo4AAAAJ&hl=en>), Ahad N. Zehmakan, [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>), and [Saman Halgamuge](<https://findanexpert.unimelb.edu.au/profile/2854-saman-halgamuge>).
 
-The Fifteenth International Conference on Learning Representations ([ICLR-2027](<https://iclr.cc/>)), 2027. (CORE A*)
+The Fifteenth International Conference on Learning Representations ([ICLR-2027](<https://iclr.cc/>)), 2027. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### Spectral Projection Gates: Node-Adaptive Global Augmentation for Graph Neural Networks
 
 [Mohammad Shirzadi](<https://scholar.google.com/citations?user=KnmnDLgAAAAJ&hl=en>), [Ali Safarpoor Dehkordi](<https://scholar.google.com/citations?user=4l-AqfYAAAAJ&hl=en&oi=sra>), [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>), and Ahad N. Zehmakan.
 
-The 41st Annual AAAI Conference on Artificial Intelligence ([AAAI-27](<https://aaai.org/conference/aaai/aaai-27/>)), 2027. (CORE A*)
+The 41st Annual AAAI Conference on Artificial Intelligence ([AAAI-27](<https://aaai.org/conference/aaai/aaai-27/>)), 2027. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### The Best Edge Can Be Distant: Learning Edge Blocking Gains for Influence Minimization
 
 [Ali Safarpoor Dehkordi](<https://scholar.google.com/citations?user=4l-AqfYAAAAJ&hl=en&oi=sra>), [Mohammad Shirzadi](<https://scholar.google.com/citations?user=KnmnDLgAAAAJ&hl=en>), and Ahad N. Zehmakan.
 
-The 41st Annual AAAI Conference on Artificial Intelligence ([AAAI-27](<https://aaai.org/conference/aaai/aaai-27/>)), 2027. (CORE A*)
+The 41st Annual AAAI Conference on Artificial Intelligence ([AAAI-27](<https://aaai.org/conference/aaai/aaai-27/>)), 2027. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### Learning Graph-Conditioned Predictors in Weight Space
 
 Zhewei Chen, [Hao Zhu](<https://scholar.google.com/citations?user=cpee-44AAAAJ&hl=en>), and Ahad N. Zehmakan
 
-The ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-27](<https://kdd2027.kdd.org/>)), 2027. (CORE A*)
+The ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-27](<https://kdd2027.kdd.org/>)), 2027. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 ### 2026
 
@@ -38,13 +38,13 @@ The ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-27](<http
 
 Zhewei Chen, [Hao Zhu](<https://scholar.google.com/citations?user=cpee-44AAAAJ&hl=en>), [Jiaojiao Jiang](<https://scholar.google.com/citations?user=s9ikcnkAAAAJ&hl=en>), and Ahad N. Zehmakan
 
-The Fortieth Annual Conference on Neural Information Processing Systems ([NeurIPS-2026](<https://neurips.cc/>)), 2026. (CORE A*)
+The Fortieth Annual Conference on Neural Information Processing Systems ([NeurIPS-2026](<https://neurips.cc/>)), 2026. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Not Just Oversmoothing: Detecting Echo Chamber Effect in Graph Neural Networks](<https://arxiv.org/pdf/2609.06521>)
 
 [Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), Ahad N. Zehmakan, [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>), and [Saman Halgamuge](<https://findanexpert.unimelb.edu.au/profile/2854-saman-halgamuge>).
 
-The Fortieth Annual Conference on Neural Information Processing Systems ([NeurIPS-2026](<https://neurips.cc/>)), 2026. (CORE A*)
+The Fortieth Annual Conference on Neural Information Processing Systems ([NeurIPS-2026](<https://neurips.cc/>)), 2026. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Friedkin–Johnsen Opinion Dynamics on Hypergraphs](<https://ieeexplore.ieee.org/abstract/document/11719865>)
 
@@ -74,31 +74,31 @@ IEEE Transactions on Knowledge and Data Engineering ([TKDE](<https://ieeexplore.
 
 [Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), Ahad N. Zehmakan, [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>), and [Saman Halgamuge](<https://findanexpert.unimelb.edu.au/profile/2854-saman-halgamuge>).
 
-The ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-26](<https://kdd2026.kdd.org/>)), 2026. (CORE A*)
+The ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-26](<https://kdd2026.kdd.org/>)), 2026. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Adaptive Initial Residual Connections for GNNs with Theoretical Guarantees](<https://arxiv.org/abs/2511.06598>)
 
 [Mohammad Shirzadi](<https://scholar.google.com/citations?user=KnmnDLgAAAAJ&hl=en>), [Ali Safarpoor Dehkordi](<https://scholar.google.com/citations?user=4l-AqfYAAAAJ&hl=en&oi=sra>), and Ahad N. Zehmakan.
 
-The 40th Annual AAAI Conference on Artificial Intelligence ([AAAI-26](<https://aaai.org/conference/aaai/aaai-26/>)), 2026. (CORE A*)
+The 40th Annual AAAI Conference on Artificial Intelligence ([AAAI-26](<https://aaai.org/conference/aaai/aaai-26/>)), 2026. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Beyond Fixed Depth: Adaptive Graph Neural Networks for Node Classification Under Varying Homophily](<https://arxiv.org/abs/2511.06608>)
 
 [Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), [Asiri Wijesinghe](<https://scholar.google.com/citations?user=dV4kyHYAAAAJ&hl=en>), and Ahad N. Zehmakan.
 
-The 40th Annual AAAI Conference on Artificial Intelligence ([AAAI-26](<https://aaai.org/conference/aaai/aaai-26/>)), 2026. (CORE A*)
+The 40th Annual AAAI Conference on Artificial Intelligence ([AAAI-26](<https://aaai.org/conference/aaai/aaai-26/>)), 2026. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Fast Estimation of Pairwise Biharmonic Distance on Graphs](<https://dl.acm.org/doi/10.1145/3802058>)
 
 [Changan Liu](<https://scholar.google.com/citations?user=uk4iwHwAAAAJ&hl=en>), Xinna Zhou, Bo Zhang, Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://scholar.google.com.hk/citations?user=DrcEuSkAAAAJ&hl=en>).
 
-SIGMOD International Conference on Management of Data ([SIGMOD-26](<https://2026.sigmod.org/>)), 2026. (CORE A*)
+SIGMOD International Conference on Management of Data ([SIGMOD-26](<https://2026.sigmod.org/>)), 2026. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Promoting Fairness in Information Access within Social Networks](<https://arxiv.org/abs/2512.14711>)
 
 [Changan Liu](<https://scholar.google.com/citations?user=uk4iwHwAAAAJ&hl=en>), [Xiaotian Zhou](<https://scholar.google.com/citations?user=ZIf9Gs0AAAAJ&hl=en>), Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://scholar.google.com.hk/citations?user=DrcEuSkAAAAJ&hl=en>).
 
-The 42nd IEEE International Conference on Data Engineering ([ICDE-26](<https://icde2026.github.io/>)), 2026. (CORE A*)
+The 42nd IEEE International Conference on Data Engineering ([ICDE-26](<https://icde2026.github.io/>)), 2026. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Efficient Edge Rewiring Strategies for Enhancing PageRank Fairness](<https://www.sciencedirect.com/science/article/pii/S0304397526000241>)
 
@@ -112,7 +112,7 @@ Theoretical Computer Science ([TCS](<https://www.sciencedirect.com/journal/theor
 
 [Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), Ahad N. Zehmakan, and [Qing Wang](<https://comp.anu.edu.au/people/qing-wang/>)
 
-The 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-25](<https://kdd2025.kdd.org/>)), 2025. (CORE A*)
+The 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-25](<https://kdd2025.kdd.org/>)), 2025. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Efficient Algorithms for Computing Random Walk Centrality](<https://ieeexplore.ieee.org/abstract/document/11203251?casa_token=XzQv2np-kMkAAAAA:gKJ3BfoVCWLl8Msnp9ExWSlikoY_wxa-mUaQfJcbmfH9Lq3SD4PQXpG3ubqIwRQHgUx99fSjpg8>)
 
@@ -124,13 +124,13 @@ IEEE Transactions on Knowledge and Data Engineering ([TKDE](<https://ieeexplore.
 
 [S. Tabaeiaghdaei](<https://scholar.google.com/citations?user=-vY2VbkAAAAJ&hl=en>), [J. Bommel](<https://netsec.ethz.ch/people/jvanbommel/>), [M. Wyss](<https://scholar.google.com/citations?hl=en&user=LilHnl6iIHEC&view_op=list_works&sortby=pubdate>), [J. Sobrinho](<https://joaosobrinho.online.lx.it.pt/>), G. Barbiero, [G. Giuliari](<https://scholar.google.ch/citations?user=7rkkVXwAAAAJ&hl=en>), Ahad N. Zehmakan, and [A. Perrig](<https://scholar.google.com/citations?user=n-Oret4AAAAJ&hl=en>).
 
-The 39th ACM Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication ([SIGCOMM-25](<https://conferences.sigcomm.org/sigcomm/2025/>)), 2025. (CORE A*)
+The 39th ACM Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication ([SIGCOMM-25](<https://conferences.sigcomm.org/sigcomm/2025/>)), 2025. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Viral Marketing and Convergence Properties in Generalised Voter Model](<https://ijcai-preprints.s3.us-west-1.amazonaws.com/2025/2712.pdf>)
 
 [Abhiram Manohara](<https://scholar.google.com.au/citations?user=q0gDfKEAAAAJ&hl=en>) and Ahad N. Zehmakan.
 
-The 34th International Joint Conference on Artificial Intelligence ([IJCAI-25](<https://2025.ijcai.org/>)), 2025. (CORE A*)
+The 34th International Joint Conference on Artificial Intelligence ([IJCAI-25](<https://2025.ijcai.org/>)), 2025. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [A First Principles Approach to Trust-Based Recommendation Systems in Social Networks](<https://www.sciencedirect.com/science/article/pii/S2468696425000163?casa_token=0BHbNGmHYIMAAAAA:5Z6JPnL1NQUXrbnf707RAktRgCshX3WJq4-QnWC4ksZAqa1FUswDDrALv1jg2KQ1tT02cshGaHA>)
 
@@ -154,13 +154,13 @@ Theoretical Computer Science ([TCS](<https://www.sciencedirect.com/journal/theor
 
 [Ali Safarpoor Dehkordi](<https://scholar.google.com/citations?user=4l-AqfYAAAAJ&hl=en&oi=sra>) and Ahad N. Zehmakan.
 
-The 24th International Conference on Autonomous Agents and Multiagent Systems ([AAMAS-25](<https://aamas2025.org/>)), 2025. (CORE A*)
+The 24th International Conference on Autonomous Agents and Multiagent Systems ([AAMAS-25](<https://aamas2025.org/>)), 2025. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [DeepSN: A Sheaf Neural Framework for Influence Maximization](<https://www.arxiv.org/abs/2412.12416>)
 
 [Asela Hevapathige](<https://scholar.google.com/citations?user=z_0UeosAAAAJ&hl=en>), [Qing Wang](<https://comp.anu.edu.au/people/qing-wang/>) and Ahad N. Zehmakan.
 
-The 39th Annual AAAI Conference on Artificial Intelligence ([AAAI-25](<https://www.wsdm-conference.org/2025/https://aaai.org/conference/aaai/aaai-25/>)), 2025. (CORE A*)
+The 39th Annual AAAI Conference on Artificial Intelligence ([AAAI-25](<https://www.wsdm-conference.org/2025/https://aaai.org/conference/aaai/aaai-25/>)), 2025. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Do Stubborn Users Always Cause More Polarization and Disagreement? A Mathematical Study](<https://arxiv.org/abs/2410.22577>)
 
@@ -186,7 +186,7 @@ The Conference on Information and Knowledge Management ([CIKM-24](<https://cikm2
 
 [Changan Liu](<https://scholar.google.com/citations?user=uk4iwHwAAAAJ&hl=en>), Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://scholar.google.com.hk/citations?user=DrcEuSkAAAAJ&hl=en>).
 
-The 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-24](<https://kdd2024.kdd.org/>)), 2024. (CORE A*)
+The 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining ([KDD-24](<https://kdd2024.kdd.org/>)), 2024. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Majority Opinion Diffusion: When Tie-breaking Rule Matters](<https://link.springer.com/article/10.1007/s10458-024-09651-y>)
 
@@ -198,19 +198,19 @@ Journal of Autonomous Agents and Multiagent Systems ([JAAMAS](<https://link.spri
 
 Zenan Lu, [Xiaotian Zhou](<https://scholar.google.com/citations?hl=en&user=ZIf9Gs0AAAAJ>), Ahad N. Zehmakan, and [Zhongzhi Zhang](<https://sites.google.com/view/ahadnzehmakan/home>).
 
-The 40th IEEE International Conference on Data Engineering ([ICDE-24](<https://icde2024.github.io/>)), 2024. (CORE A*)
+The 40th IEEE International Conference on Data Engineering ([ICDE-24](<https://icde2024.github.io/>)), 2024. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Viral Marketing in Social Networks with Competing Products](<https://arxiv.org/abs/2312.15819>)
 
 Ahad N. Zehmakan, [Xiaotian Zhou](<https://scholar.google.com/citations?hl=en&user=ZIf9Gs0AAAAJ>), and [Zhongzhi Zhang](<https://sites.google.com/view/ahadnzehmakan/home>).
 
-The 23rd International Conference on Autonomous Agents and Multiagent Systems ([AAMAS-24](<https://www.aamas2024-conference.auckland.ac.nz/>)), 2024. (CORE A*)
+The 23rd International Conference on Autonomous Agents and Multiagent Systems ([AAMAS-24](<https://www.aamas2024-conference.auckland.ac.nz/>)), 2024. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Majority-based Preference Diffusion on Social Networks](<https://arxiv.org/abs/2312.15140>)
 
 Ahad N. Zehmakan.
 
-The 23rd International Conference on Autonomous Agents and Multiagent Systems ([AAMAS-24](<https://www.aamas2024-conference.auckland.ac.nz/>)), 2024. (CORE A*)
+The 23rd International Conference on Autonomous Agents and Multiagent Systems ([AAMAS-24](<https://www.aamas2024-conference.auckland.ac.nz/>)), 2024. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 ### 2023
 
@@ -260,13 +260,13 @@ The 26th European Conference on Artificial Intelligence ([ECAI-23](<https://ecai
 
 Ahad N. Zehmakan, [Charlotte Out](<https://scholar.google.co.uk/citations?user=UFUPwjQAAAAJ&hl=en>), Sajjad Hesamipour Khelejan.
 
-The 32nd International Joint Conference on Artificial Intelligence ([IJCAI-23](<https://ijcai-23.org/>)), 2023. (CORE A*)
+The 32nd International Joint Conference on Artificial Intelligence ([IJCAI-23](<https://ijcai-23.org/>)), 2023. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Random Majority Opinion Diffusion: Stabilization Time, Absorbing States, and Influential Nodes](<https://arxiv.org/abs/2302.06760>)
 
 Ahad N. Zehmakan.
 
-The 22nd International Conference on Autonomous Agents and Multiagent Systems ([AAMAS-23](<https://aamas2023.soton.ac.uk/>)), 2023. (CORE A*)
+The 22nd International Conference on Autonomous Agents and Multiagent Systems ([AAMAS-23](<https://aamas2023.soton.ac.uk/>)), 2023. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 Nominated for Best Paper Award
 
@@ -282,13 +282,13 @@ The 25th International Conference on Artificial Intelligence and Statistics ([AI
 
 [Charlotte Out](<https://scholar.google.co.uk/citations?user=UFUPwjQAAAAJ&hl=en>) and Ahad N. Zehmakan.
 
-The 30th International Joint Conference on Artificial Intelligence ([IJCAI-21](<https://ijcai-21.org/>)), 2021. (CORE A*)
+The 30th International Joint Conference on Artificial Intelligence ([IJCAI-21](<https://ijcai-21.org/>)), 2021. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Majority Opinion Diffusion in Social Networks: An Adversarial Approach](<https://arxiv.org/abs/2012.03143>)
 
 Ahad N. Zehmakan.
 
-The 35th AAAI Conference on Artificial Intelligence ([AAAI-21](<https://aaai.org/Conferences/AAAI-21/>)), 2021. (CORE A*)
+The 35th AAAI Conference on Artificial Intelligence ([AAAI-21](<https://aaai.org/Conferences/AAAI-21/>)), 2021. (<span class="core-star">CORE A<sup>*</sup></span>)
 
 #### [Threshold Behavior of Democratic Opinion Dynamics](<https://link.springer.com/article/10.1007/s10955-020-02515-1>)
 
