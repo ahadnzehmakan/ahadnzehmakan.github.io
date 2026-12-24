@@ -52,7 +52,7 @@ Regular reviewer for the following computer science and mathematics journals.
 
 - [IEEE Transactions on Knowledge and Data Engineering (TKDE)](<https://www.computer.org/csdl/journal/tk>)
 
-- [IEEE Transactions on Neural Networks and Learning System (TNNLS)](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962385>)
+- [IEEE Transactions on Neural Networks and Learning Systems (TNNLS)](<https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962385>)
 
 - [Information Sciences](<https://www.sciencedirect.com/journal/information-sciences>)
 
